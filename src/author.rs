@@ -1,7 +1,7 @@
 //! Typed declarations for new documents and edits. Building a declaration does not run it.
 //!
 //! ```
-//! use cmi_rs_docx::{Block, Child, Document, Paragraph, Result, Section, Sequence};
+//! use cmi_docx_rs::{Block, Child, Document, Paragraph, Result, Section, Sequence};
 //!
 //! fn report_section() -> Section {
 //!     Section::new()

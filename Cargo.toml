@@ -3,6 +3,8 @@ name = "cmi-docx-rs"
 version = "0.1.0"
 edition = "2024"
 description = "Declarative async authoring and preserving editing of Word documents"
+license-file = "LICENSE"
+repository = "https://github.com/childmindresearch/cmi-docx-rs"
 
 [dependencies]
 zip = { version = "~9.9.0", default-features = false, features = [
