@@ -1,0 +1,14 @@
+[package]
+name = "cmi-rs-docx"
+version = "0.1.0"
+edition = "2024"
+description = "Declarative async authoring and preserving editing of Word documents"
+
+[dependencies]
+zip = { version = "~9.7.3", default-features = false, features = ["deflate-flate2"] }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+roxmltree = "0.21"
+futures-util = { version = "0.3", default-features = false, features = ["std", "async-await"] }
+
+[dev-dependencies]
+futures-executor = "0.3"
