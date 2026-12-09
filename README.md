@@ -76,6 +76,10 @@ cargo run --example fill_template -- tests/fixtures/minutes-template.docx filled
 
 ## Development
 
+With `prek` and Rust Clippy installed, run `prek install` once to enable the
+pre-commit hook. It runs Clippy on all Cargo targets when committing Rust or
+Cargo changes and blocks the commit on lint warnings.
+
 ```sh
 cargo test --locked
 ```

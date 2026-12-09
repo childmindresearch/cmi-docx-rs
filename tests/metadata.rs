@@ -1,6 +1,6 @@
 use std::io::{Cursor, Write};
 
-use cmi_rs_docx::Docx;
+use cmi_docx_rs::Docx;
 
 const RELS: &str = "http://schemas.openxmlformats.org/package/2006/relationships";
 const OFFICE: &str =

@@ -1,6 +1,6 @@
 use std::io::{Cursor, Read, Write};
 
-use cmi_rs_docx::*;
+use cmi_docx_rs::*;
 use roxmltree::{Document, Node};
 
 const W: &str = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";

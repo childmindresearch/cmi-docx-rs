@@ -1,5 +1,5 @@
 //! Write an annotated Word document. Pass an output path as the first argument.
-use cmi_rs_docx::{Child, Document, Paragraph, Result, Run, Section};
+use cmi_docx_rs::{Child, Document, Paragraph, Result, Run, Section};
 
 fn main() -> Result<()> {
     let path = std::env::args_os()

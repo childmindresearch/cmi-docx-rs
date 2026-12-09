@@ -1,5 +1,5 @@
 //! Fill literal placeholders in a template's body and default headers and footers.
-use cmi_rs_docx::{Docx, Error, Result};
+use cmi_docx_rs::{Docx, Error, Result};
 
 fn main() -> Result<()> {
     let args: Vec<_> = std::env::args().skip(1).collect();

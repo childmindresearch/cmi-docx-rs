@@ -4,7 +4,7 @@ use std::{
     task::{Poll, Waker},
 };
 
-use cmi_rs_docx::{
+use cmi_docx_rs::{
     Block, BlockData, Cell, CellFormat, Child, Document, Error, Image, Inline, InlineData,
     Orientation, Paragraph, ParagraphStyle, Row, Run, RunFormat, Section, SectionProperties,
     Sequence, Style, Table, TableFormat,
@@ -204,7 +204,7 @@ fn lazy_sequences_expand_in_place() {
 
 #[test]
 fn immediate_fallible_children_use_the_same_error_context() {
-    let result: cmi_rs_docx::Result<Cell> = Err(Error::message("missing cell"));
+    let result: cmi_docx_rs::Result<Cell> = Err(Error::message("missing cell"));
     let error =
         block_on(Block::from(Table::new().row(Row::new().cell(result))).resolve()).unwrap_err();
     assert_eq!(error.to_string(), "block.row[0].cell[0]: missing cell");

@@ -1,6 +1,6 @@
 use std::io::{Cursor, Read};
 
-use cmi_rs_docx::*;
+use cmi_docx_rs::*;
 use roxmltree::{Document, Node};
 use zip::ZipArchive;
 

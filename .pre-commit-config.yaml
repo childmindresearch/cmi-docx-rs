@@ -1,0 +1,10 @@
+repos:
+  - repo: local
+    hooks:
+      - id: clippy
+        name: Clippy
+        entry: cargo clippy --locked --all-targets -- -D warnings
+        language: system
+        files: '(\.rs$|(^|/)(Cargo\.(toml|lock)|(rust-toolchain|clippy)(\.toml)?)$|(^|/)\.cargo/config(\.toml)?$)'
+        pass_filenames: false
+        stages: [pre-commit]

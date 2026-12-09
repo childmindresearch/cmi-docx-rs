@@ -3,7 +3,7 @@ use std::{
     ops::Range,
 };
 
-use cmi_rs_docx::{
+use cmi_docx_rs::{
     BlockData, CellData, Docx, Image, InlineData, ParagraphData, RunData, RunFormat, TableData,
     VerticalMerge,
     edit::{Block, CommentAnchorKind},
@@ -217,8 +217,8 @@ fn styles_suffix_across_adjacent_text_children_and_preserves_the_marker() {
 
 #[test]
 fn styles_suffix_in_a_rendered_run_with_a_line_break() {
-    let content = cmi_rs_docx::Content {
-        sections: vec![cmi_rs_docx::SectionData {
+    let content = cmi_docx_rs::Content {
+        sections: vec![cmi_docx_rs::SectionData {
             blocks: vec![paragraph("line\n21st")],
             ..Default::default()
         }],

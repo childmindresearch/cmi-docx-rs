@@ -1,5 +1,5 @@
 //! Create a field guide. Pass an output path as the first argument.
-use cmi_rs_docx::{
+use cmi_docx_rs::{
     BlockData, Border, BorderSide, CellData, Content, InlineData, Orientation, ParagraphData,
     ParagraphFormat, ParagraphStyle, Result, RunData, RunFormat, SectionData, SectionProperties,
     SectionStart, Style, TableData, TableFormat, TableRegionFormat, TableStyle,

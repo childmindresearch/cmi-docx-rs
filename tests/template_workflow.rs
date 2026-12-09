@@ -29,8 +29,8 @@ fn text(node: roxmltree::Node<'_, '_>) -> String {
 }
 
 #[test]
-fn opening_and_saving_an_independent_document_preserves_every_part() -> cmi_rs_docx::Result<()> {
-    let opened = cmi_rs_docx::Docx::from_bytes(MINUTES)?;
+fn opening_and_saving_an_independent_document_preserves_every_part() -> cmi_docx_rs::Result<()> {
+    let opened = cmi_docx_rs::Docx::from_bytes(MINUTES)?;
     let before = parts(MINUTES);
     let after = parts(&opened.to_bytes()?);
     assert_eq!(
@@ -53,8 +53,8 @@ fn opening_and_saving_an_independent_document_preserves_every_part() -> cmi_rs_d
 }
 
 #[test]
-fn replace_format_and_insert_into_an_independently_authored_template() -> cmi_rs_docx::Result<()> {
-    use cmi_rs_docx::{Block, Child, Docx, Error, Paragraph, RunFormat};
+fn replace_format_and_insert_into_an_independently_authored_template() -> cmi_docx_rs::Result<()> {
+    use cmi_docx_rs::{Block, Child, Docx, Error, Paragraph, RunFormat};
     use futures_executor::block_on;
 
     let mut doc = Docx::from_bytes(MINUTES)?;
@@ -129,8 +129,8 @@ fn replace_format_and_insert_into_an_independently_authored_template() -> cmi_rs
 }
 
 #[test]
-fn inserts_a_table_and_two_captioned_images_before_the_same_heading() -> cmi_rs_docx::Result<()> {
-    use cmi_rs_docx::{Cell, Docx, Image, Paragraph, Row, Sequence, Table};
+fn inserts_a_table_and_two_captioned_images_before_the_same_heading() -> cmi_docx_rs::Result<()> {
+    use cmi_docx_rs::{Cell, Docx, Image, Paragraph, Row, Sequence, Table};
     let mut doc = Docx::from_bytes(MINUTES)?;
     let anchor = doc
         .find_body_paragraph(|p| p.text == "Decisions")?
